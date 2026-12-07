@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>孫東寶台式牛排｜大同雙連・文山景美・新店中正</title>
+<meta name="description" content="孫東寶台式牛排，牛排加自助吧吃到飽。大同雙連、文山景美、新店中正三家門市，一鍵訂位、一鍵導航。">
+<style>
+  :root{
+    --bg:#16110e; --panel:#211a15; --line:#3a2e25;
+    --ink:#f4ece3; --muted:#b9a99a; --ember:#e8743b; --ember-2:#ffb071;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+  .sample{background:#ffd75e;color:#2b2000;text-align:center;font-size:14px;padding:8px 12px;font-weight:600}
+
+  header.hero{position:relative;overflow:hidden;padding:72px 0 56px;
+    background:
+      radial-gradient(600px 300px at 85% 0%, rgba(232,116,59,.35), transparent 70%),
+      radial-gradient(500px 260px at 0% 100%, rgba(255,176,113,.12), transparent 70%),
+      var(--bg)}
+  .brand{display:inline-block;font-size:14px;letter-spacing:.2em;color:var(--ember-2);border:1px solid var(--line);
+    padding:4px 12px;border-radius:999px}
+  h1{font-size:clamp(34px,7vw,58px);line-height:1.15;margin:18px 0 12px;font-weight:800}
+  h1 em{font-style:normal;color:var(--ember)}
+  .lead{font-size:clamp(16px,2.6vw,19px);color:var(--muted);max-width:34em;margin:0 0 28px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;
+    padding:13px 22px;border-radius:999px;font-size:16px;transition:transform .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn.primary{background:var(--ember);color:#1b0f08}
+  .btn.ghost{border:1px solid var(--line);color:var(--ink)}
+
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(24px,4vw,32px);margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 28px}
+
+  .stores{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card h3{margin:0 0 4px;font-size:21px}
+  .card .area{color:var(--ember-2);font-size:14px;margin-bottom:14px}
+  .row{display:flex;gap:10px;font-size:15px;color:var(--muted);margin:6px 0}
+  .row b{color:var(--ink);font-weight:600;min-width:4.5em}
+  .tbd{color:#ffd75e}
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+  .actions a{text-align:center;text-decoration:none;font-weight:700;padding:11px 8px;border-radius:10px;font-size:15px}
+  .actions .call{background:var(--ember);color:#1b0f08}
+  .actions .map{border:1px solid var(--line)}
+  .actions .disabled{background:#3a2e25;color:var(--muted);pointer-events:none}
+
+  .menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .price{font-size:42px;font-weight:800;color:var(--ember);line-height:1}
+  .price small{font-size:16px;color:var(--muted);font-weight:500;margin-left:4px}
+  ul.list{margin:12px 0 0;padding-left:1.2em;color:var(--muted)}
+  ul.list li{margin:4px 0}
+
+  .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+  .ph{aspect-ratio:1/1;border-radius:12px;border:1px dashed var(--line);display:grid;place-items:center;
+    color:var(--muted);font-size:13px;text-align:center;padding:8px;
+    background:repeating-linear-gradient(45deg,#1d1612 0 10px,#211a15 10px 20px)}
+
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;font-size:16px}
+  details p{color:var(--muted);margin:10px 0 0}
+
+  footer{border-top:1px solid var(--line);padding:36px 0 90px;color:var(--muted);font-size:14px}
+  .social{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+  .social a{text-decoration:none;border:1px solid var(--line);padding:8px 16px;border-radius:999px;color:var(--ink)}
+
+  /* 手機底部固定訂位列 */
+  .sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(22,17,14,.96);border-top:1px solid var(--line);
+    padding:10px 16px;display:flex;gap:10px;backdrop-filter:blur(6px)}
+  .sticky a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:12px;border-radius:10px}
+  .sticky .a1{background:var(--ember);color:#1b0f08}
+  .sticky .a2{border:1px solid var(--line)}
+  @media (min-width:760px){.sticky{display:none} footer{padding-bottom:36px}}
+</style>
+</head>
+<body>
+
+<div class="sample">範例頁面：黃色字標示的資料尚待店家確認，正式上線前會替換</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="brand">孫東寶台式牛排</span>
+    <h1>一份牛排，<br><em>自助吧吃到飽</em></h1>
+    <p class="lead">熱騰騰的鐵板牛排，配上現烤披薩、酥皮湯和整排自助吧。大同雙連、文山景美、新店中正，離你最近的那家，打一通電話就能訂位。</p>
+    <div class="cta">
+      <a class="btn primary" href="#stores">找門市・立即訂位</a>
+      <a class="btn ghost" href="#menu">看價格與自助吧</a>
+    </div>
+  </div>
+</header>
+
+<section id="stores">
+  <div class="wrap">
+    <h2>三家門市</h2>
+    <p class="sub">點「打電話訂位」直接撥號，點「導航」打開 Google 地圖。</p>
+    <div class="stores">
+
+      <article class="card">
+        <h3>大同雙連店</h3>
+        <div class="area">捷運雙連站附近</div>
+        <div class="row"><b>地址</b><span class="tbd">待確認</span></div>
+        <div class="row"><b>電話</b><span>02-2550-1068</span></div>
+        <div class="row"><b>營業時間</b><span class="tbd">待確認</span></div>
+        <div class="actions">
+          <a class="call" href="tel:0225501068">打電話訂位</a>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=%E5%AD%AB%E6%9D%B1%E5%AF%B6+%E9%9B%99%E9%80%A3%E5%BA%97" target="_blank" rel="noopener">導航</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>文山景美店</h3>
+        <div class="area">景美商圈</div>
+        <div class="row"><b>地址</b><span class="tbd">待確認</span></div>
+        <div class="row"><b>電話</b><span>02-2931-8808</span></div>
+        <div class="row"><b>營業時間</b><span class="tbd">待確認</span></div>
+        <div class="actions">
+          <a class="call" href="tel:0229318808">打電話訂位</a>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=%E5%AD%AB%E6%9D%B1%E5%AF%B6+%E6%99%AF%E7%BE%8E%E5%BA%97" target="_blank" rel="noopener">導航</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>新店中正店</h3>
+        <div class="area">新店中正路</div>
+        <div class="row"><b>地址</b><span class="tbd">待確認</span></div>
+        <div class="row"><b>電話</b><span class="tbd">待確認（原號碼多一碼）</span></div>
+        <div class="row"><b>營業時間</b><span class="tbd">待確認</span></div>
+        <div class="actions">
+          <a class="call disabled" href="#">電話確認中</a>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=%E5%AD%AB%E6%9D%B1%E5%AF%B6+%E6%96%B0%E5%BA%97%E4%B8%AD%E6%AD%A3%E5%BA%97" target="_blank" rel="noopener">導航</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <h2>價格與自助吧</h2>
+    <p class="sub">點一份主餐，自助吧無限享用。</p>
+    <div class="menu">
+      <div class="card">
+        <div class="price">270<small>元起</small></div>
+        <p class="tbd" style="margin:8px 0 0;font-size:14px">價格待店家確認</p>
+        <ul class="list">
+          <li>招牌台式鐵板牛排</li>
+          <li>含自助吧吃到飽</li>
+          <li class="tbd">用餐時間、服務費：待確認</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 6px">自助吧有什麼</h3>
+        <ul class="list">
+          <li>現烤披薩</li>
+          <li>酥皮湯</li>
+          <li class="tbd">其他品項待店家提供</li>
+        </ul>
+      </div>
+    </div>
+    <div class="photos">
+      <div class="ph">招牌牛排照<br>（店家提供）</div>
+      <div class="ph">自助吧照<br>（店家提供）</div>
+      <div class="ph">店內環境照<br>（店家提供）</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>常見問題</h2>
+    <p class="sub">答案待店家確認後補上。</p>
+    <details><summary>需要先訂位嗎？</summary><p class="tbd">待確認</p></details>
+    <details><summary>自助吧用餐有時間限制嗎？</summary><p class="tbd">待確認</p></details>
+    <details><summary>小朋友怎麼收費？</summary><p class="tbd">待確認</p></details>
+    <details><summary>可以刷卡或行動支付嗎？</summary><p class="tbd">待確認</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="social">
+      <a href="https://www.tiktok.com/@user8736154119610" target="_blank" rel="noopener">TikTok</a>
+      <a href="#" class="tbd">Facebook（待補）</a>
+      <a href="#" class="tbd">Instagram（待補）</a>
+    </div>
+    <div>© 孫東寶台式牛排　門市資訊以店內公告為準</div>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="a1" href="#stores">立即訂位</a>
+  <a class="a2" href="#menu">看價格</a>
+</div>
+
+</body>
+</html>
